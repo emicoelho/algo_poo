@@ -1,0 +1,8 @@
+package Ex04;
+
+public enum Acabamento {
+
+    // acabamento (PARA_RESTAURO, USADA, NOVA, NOVA_COM_ALTO_ACABAMENTO)
+
+    PARA_RESTAURO, USADA, NOVA, NOVA_COM_ALTO_ACABAMENTO
+}
